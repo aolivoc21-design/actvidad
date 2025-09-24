@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Validador Léxico con Expresiones Regulares</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Validador Léxico con Expresiones Regulares (JavaScript)</h1>
+
+  <!-- 1) Correo institucional -->
+  <div class="card">
+    <label for="email">1) Correo institucional</label>
+    <div class="row">
+      <input id="email" type="text" placeholder="ej: juan12@curnvirtual.edu.co o a.martinez@curn.edu.co"/>
+      <button onclick="checkEmail()">Verificar</button>
+    </div>
+    <div id="emailMsg" style="margin-top:10px"></div>
+  </div>
+
+  <!-- 2) Número hexadecimal -->
+  <div class="card">
+    <label for="hex">2) Número hexadecimal</label>
+    <div class="row">
+      <input id="hex" type="text" placeholder="#FFF o #1a2b3c"/>
+      <button onclick="checkHex()">Verificar</button>
+    </div>
+    <div id="hexMsg" style="margin-top:10px"></div>
+  </div>
+
+  <!-- 3) Número decimal -->
+  <div class="card">
+    <label for="decimal">3) Número decimal (0,0 a 5,0)</label>
+    <div class="row">
+      <input id="decimal" type="text" placeholder="ej: 3,5 o 0,0 o 5,0"/>
+      <button onclick="checkDecimal()">Verificar</button>
+    </div>
+    <div id="decMsg" style="margin-top:10px"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
